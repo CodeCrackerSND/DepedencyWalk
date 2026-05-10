@@ -1,0 +1,17 @@
+https://stackoverflow.com/questions/1053180/loadlibrary-error-code-127
+
+Check Your Project’s SDK Version
+
+Make sure that your project is configured to use an appropriate
+version of the Windows SDK.
+
+Open Project Properties:
+
+Right-click on your project in Solution Explorer and select Properties.
+
+Navigate to Configuration Properties › General.
+Check the Windows SDK Version dropdown.
+
+Ensure that it is set to a valid SDK version (e.g., 10.0.19041.0 for Windows 10,
+or whatever is appropriate for your version of Windows).
+
